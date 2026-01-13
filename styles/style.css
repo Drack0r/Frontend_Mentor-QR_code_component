@@ -1,0 +1,101 @@
+/* Variables */
+:root {
+  /* Font */
+  --font-family-primary: "Outfit", sans-serif;
+  --font-size-body: 15px;
+  --font-size-heading: 22px;
+
+  /* Color */
+  --white: #ffffff;
+  --slate-300: #d5e1ef;
+  --slate-500: #68778d;
+  --slate-900: #1f314f;
+
+  /* Spacing */
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+
+  /* Box shadow */
+  --box-shadow-primary: 0 25px 25px rgba(0, 0, 0, 0.0477);
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global */
+body {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-body);
+  line-height: 1.4;
+  text-align: center;
+  letter-spacing: 0.2px;
+  color: var(--slate-900);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 40px);
+  background: var(--slate-300);
+}
+@media screen and (max-height: 555px) {
+  .container {
+    padding-bottom: 10px;
+  }
+}
+
+/* QR Card */
+.qr-card {
+  height: 499px;
+  width: 320px;
+  padding: var(--spacing-sm);
+  background: var(--white);
+  border-radius: 20px;
+  box-shadow: var(--box-shadow-primary);
+}
+
+/* QR Card Image */
+.qr-card__image-wrapper {
+  height: 288px;
+  width: 100%;
+  margin-bottom: var(--spacing-md);
+}
+
+.qr-card__image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* QR Card Content */
+.qr-card__content {
+  padding: 0 var(--spacing-sm);
+}
+
+.qr-card__title {
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-size-heading);
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.qr-card__description {
+  color: var(--slate-500);
+}
+
+/* Footer */
+.attribution {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 100%;
+  font-size: clamp(0.7rem, 3vw, 1rem);
+  background: var(--white);
+  box-shadow: var(--box-shadow-primary);
+}
